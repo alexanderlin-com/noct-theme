@@ -12,7 +12,7 @@ local noct = {
   cursor_fg = "#0A0A0A",
   cursor_border = "#CDB4FF",
   selection_fg = "#EEFFFF",
-  selection_bg = "#CDB4FF25",
+  selection_bg = "#CDB4FF",
   ansi = {
     "#3D3D6B", "#FF8FAB", "#B8F0B0", "#FFD6A5",
     "#A0C4FF", "#CDB4FF", "#97EEFF", "#E8F0FF",

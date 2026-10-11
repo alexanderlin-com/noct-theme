@@ -13,7 +13,7 @@ foreground #EEFFFF
 background #0A0A0A
 cursor #CDB4FF
 cursor_text_color #0A0A0A
-selection_background #CDB4FF25
+selection_background #CDB4FF
 
 color0  #3D3D6B
 color1  #FF8FAB

@@ -22,7 +22,7 @@ local c = {
   fg_ghost    = "#4A4A6A",
 
   -- accents
-  teal        = "#7DF5D8",
+  cyan        = "#5CE1FF",
   lavender    = "#CDB4FF",
   periwinkle  = "#A0C4FF",
   aqua        = "#97EEFF",
@@ -36,7 +36,7 @@ local c = {
   error       = "#FF8FAB",
   warn        = "#FFD6A5",
   info        = "#A0C4FF",
-  hint        = "#7DF5D8",
+  hint        = "#38D0FF",
 
   -- git
   added       = "#B8F0B0",
@@ -54,8 +54,8 @@ end
 hi("Normal",          { fg = c.fg,       bg = c.bg })
 hi("NormalNC",        { fg = c.fg_dim,   bg = c.bg })
 hi("NormalFloat",     { fg = c.fg,       bg = c.bg_solid })
-hi("FloatBorder",     { fg = c.teal,     bg = c.bg_solid })
-hi("FloatTitle",      { fg = c.teal,     bg = c.bg_solid, bold = true })
+hi("FloatBorder",     { fg = c.cyan,     bg = c.bg_solid })
+hi("FloatTitle",      { fg = c.cyan,     bg = c.bg_solid, bold = true })
 
 -- =========================================================
 --  Syntax
@@ -89,15 +89,15 @@ hi("StorageClass",    { fg = c.lavender })
 hi("Structure",       { fg = c.gold })
 hi("Typedef",         { fg = c.gold })
 
-hi("Special",         { fg = c.teal })
-hi("SpecialChar",     { fg = c.teal })
+hi("Special",         { fg = c.cyan })
+hi("SpecialChar",     { fg = c.cyan })
 hi("Delimiter",       { fg = c.aqua })
 hi("SpecialComment",  { fg = c.fg_ghost, italic = true })
 
 hi("Underlined",      { underline = true })
 hi("Ignore",          { fg = c.fg_ghost })
 hi("Error",           { fg = c.error })
-hi("Todo",            { fg = c.bg_solid, bg = c.teal, bold = true })
+hi("Todo",            { fg = c.bg_solid, bg = c.cyan, bold = true })
 
 -- =========================================================
 --  UI
@@ -119,7 +119,7 @@ hi("MatchParen",      { fg = c.lavender,  bold = true, underline = true })
 hi("Visual",          { bg = "#2D2640" })
 hi("VisualNOS",       { bg = "#1E1A2E" })
 
-hi("Search",          { fg = c.bg_solid,  bg = c.teal })
+hi("Search",          { fg = c.bg_solid,  bg = c.cyan })
 hi("IncSearch",       { fg = c.bg_solid,  bg = c.lavender })
 hi("CurSearch",       { fg = c.bg_solid,  bg = c.lavender })
 hi("Substitute",      { fg = c.bg_solid,  bg = c.pink })
@@ -134,22 +134,22 @@ hi("TabLineSel",      { fg = c.fg,        bg = c.bg,      bold = true })
 hi("TabLineFill",     { bg = c.bg_solid })
 
 hi("Pmenu",           { fg = c.fg,        bg = c.bg_solid })
-hi("PmenuSel",        { fg = c.teal,      bg = "#1A1A1A", bold = true })
+hi("PmenuSel",        { fg = c.cyan,      bg = "#1A1A1A", bold = true })
 hi("PmenuSbar",       { bg = c.bg_subtle })
-hi("PmenuThumb",      { bg = c.teal })
+hi("PmenuThumb",      { bg = c.cyan })
 
-hi("WildMenu",        { fg = c.bg_solid,  bg = c.teal })
+hi("WildMenu",        { fg = c.bg_solid,  bg = c.cyan })
 
 hi("Directory",       { fg = c.periwinkle })
-hi("Title",           { fg = c.teal,      bold = true })
+hi("Title",           { fg = c.cyan,      bold = true })
 
 hi("NonText",         { fg = "#2A2A3A" })
 hi("SpecialKey",      { fg = "#2A2A3A" })
 hi("Whitespace",      { fg = "#2A2A3A" })
 hi("EndOfBuffer",     { fg = "#2A2A3A" })
 
-hi("Question",        { fg = c.teal })
-hi("MoreMsg",         { fg = c.teal })
+hi("Question",        { fg = c.cyan })
+hi("MoreMsg",         { fg = c.cyan })
 hi("ModeMsg",         { fg = c.fg,        bold = true })
 hi("MsgArea",         { fg = c.fg_dim })
 hi("WarningMsg",      { fg = c.warn })
@@ -211,7 +211,7 @@ hi("@constructor",              { fg = c.gold })
 
 hi("@string",                   { fg = c.mint })
 hi("@string.escape",            { fg = c.fg })
-hi("@string.special",           { fg = c.teal })
+hi("@string.special",           { fg = c.cyan })
 hi("@string.regexp",            { fg = c.orange })
 
 hi("@number",                   { fg = c.orange })
@@ -235,7 +235,7 @@ hi("@operator",                 { fg = c.aqua })
 hi("@punctuation",              { fg = c.aqua })
 hi("@punctuation.delimiter",    { fg = c.aqua })
 hi("@punctuation.bracket",      { fg = c.aqua })
-hi("@punctuation.special",      { fg = c.teal })
+hi("@punctuation.special",      { fg = c.cyan })
 
 hi("@namespace",                { fg = c.fg })
 hi("@module",                   { fg = c.fg,         italic = true })
@@ -248,10 +248,10 @@ hi("@attribute",                { fg = c.lavender })
 hi("@property",                 { fg = c.pink })
 
 hi("@markup.heading",           { fg = c.lavender,   bold = true })
-hi("@markup.link",              { fg = c.teal,       underline = true })
+hi("@markup.link",              { fg = c.cyan,       underline = true })
 hi("@markup.link.label",        { fg = c.pink })
 hi("@markup.raw",               { fg = c.mint })
 hi("@markup.italic",            { fg = c.pink,       italic = true })
 hi("@markup.bold",              { fg = c.pink,       bold = true })
-hi("@markup.list",              { fg = c.teal })
+hi("@markup.list",              { fg = c.cyan })
 hi("@markup.quote",             { fg = c.aqua,       italic = true })

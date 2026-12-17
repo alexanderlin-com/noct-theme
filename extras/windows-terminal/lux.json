@@ -1,0 +1,23 @@
+{
+    "name": "Lux",
+    "background": "#FAFAFA",
+    "foreground": "#231F33",
+    "cursorColor": "#7C4DDB",
+    "selectionBackground": "#E0D2FF",
+    "black": "#2B2B3A",
+    "red": "#CC2E68",
+    "green": "#1C7C45",
+    "yellow": "#A35A00",
+    "blue": "#3F66DE",
+    "purple": "#7C4DDB",
+    "cyan": "#007A8A",
+    "white": "#6B6B7B",
+    "brightBlack": "#565670",
+    "brightRed": "#E0457F",
+    "brightGreen": "#2B9156",
+    "brightYellow": "#9A7800",
+    "brightBlue": "#5580F0",
+    "brightPurple": "#9466F0",
+    "brightCyan": "#008EA0",
+    "brightWhite": "#80808F"
+}

@@ -1,4 +1,4 @@
-# Generated from templates/extras/wezterm/noct.toml. Do not edit.
+# Generated from templates/extras/wezterm/NAME.toml. Do not edit.
 
 [colors]
 foreground = "{{text}}"
@@ -30,4 +30,4 @@ brights = [
 ]
 
 [metadata]
-name = "Noct"
+name = "{{theme.label}}"

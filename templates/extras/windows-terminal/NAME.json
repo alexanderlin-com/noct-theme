@@ -1,5 +1,5 @@
 {
-    "name": "Noct",
+    "name": "{{theme.label}}",
     "background": "{{void}}",
     "foreground": "{{text}}",
     "cursorColor": "{{lavender}}",

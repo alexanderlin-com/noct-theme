@@ -1,5 +1,5 @@
 #!/bin/sh
-# Install Noct for one or more apps.
+# Install Noct (dark) and Lux (light) for one or more apps.
 #
 # Copies theme files into place. It never edits your app settings: it prints
 # the line to add instead. An existing file that differs is backed up first.
@@ -55,21 +55,27 @@ found() {
 }
 
 install_nvim() {
-    copy "$root/colors/noct.lua" "$config/nvim/colors/noct.lua" || return 1
+    for theme in noct lux; do
+        copy "$root/colors/$theme.lua" "$config/nvim/colors/$theme.lua" || return 1
+    done
     echo "  to use it, add to $config/nvim/init.lua:"
-    echo '    vim.cmd.colorscheme("noct")'
+    echo '    vim.cmd.colorscheme("noct")    -- or "lux"'
 }
 
 install_kitty() {
-    copy "$root/extras/kitty/noct.conf" "$config/kitty/noct.conf" || return 1
+    for theme in noct lux; do
+        copy "$root/extras/kitty/$theme.conf" "$config/kitty/$theme.conf" || return 1
+    done
     echo "  to use it, add to the end of $config/kitty/kitty.conf:"
-    echo '    include noct.conf'
+    echo '    include noct.conf    (or lux.conf)'
 }
 
 install_wezterm() {
-    copy "$root/extras/wezterm/noct.toml" "$config/wezterm/colors/noct.toml" || return 1
+    for theme in noct lux; do
+        copy "$root/extras/wezterm/$theme.toml" "$config/wezterm/colors/$theme.toml" || return 1
+    done
     echo "  to use it, add to your WezTerm config, before 'return config':"
-    echo '    config.color_scheme = "Noct"'
+    echo '    config.color_scheme = "Noct"    -- or "Lux"'
 }
 
 install_vscode() {
@@ -90,7 +96,7 @@ install_vscode() {
             echo "  old copy found, delete it: $HOME/.vscode/extensions/$old"
         fi
     done
-    echo "  to use it, run 'Preferences: Color Theme' and choose Noct"
+    echo "  to use it, run 'Preferences: Color Theme' and choose Noct or Lux"
 }
 
 apps=

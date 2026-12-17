@@ -1,0 +1,57 @@
+{
+  "theme": {
+    "label": "Lux",
+    "type": "light",
+    "nvim_background": "void",
+    "git_alpha": "FF"
+  },
+  "colors": {
+    "void": "#FAFAFA",
+    "surface": "#F1F1F1",
+    "raised": "#EBEBEB",
+    "line": "#C6C6D6",
+    "indigo": "#E4DEFA",
+    "ghost": "#6C6C8C",
+    "muted": "#676767",
+    "dim": "#3A3A3A",
+    "text": "#231F33",
+    "bright": "#0A0A0A",
+    "on_accent": "#FFFFFF",
+    "veil": "#B9A0F5",
+
+    "cyan": "#0075AD",
+    "lavender": "#7C4DDB",
+    "periwinkle": "#3F66DE",
+    "aqua": "#007A8A",
+    "mint": "#1C7C45",
+    "peach": "#A35A00",
+    "pink": "#CC2E68",
+    "gold": "#806300",
+    "orange": "#BF4719",
+
+    "selection": "#E0D2FF",
+    "selection_dim": "#EFE8FF",
+    "diff_add": "#DDF5DC",
+    "diff_change": "#DDEBFF",
+    "diff_delete": "#FFE3EA",
+    "diff_text": "#C4DAFF"
+  },
+  "terminal": {
+    "black": "#2B2B3A",
+    "red": "pink",
+    "green": "mint",
+    "yellow": "peach",
+    "blue": "periwinkle",
+    "purple": "lavender",
+    "cyan": "aqua",
+    "white": "#6B6B7B",
+    "bright_black": "#565670",
+    "bright_red": "#E0457F",
+    "bright_green": "#2B9156",
+    "bright_yellow": "#9A7800",
+    "bright_blue": "#5580F0",
+    "bright_purple": "#9466F0",
+    "bright_cyan": "#008EA0",
+    "bright_white": "#80808F"
+  }
+}

@@ -1,0 +1,33 @@
+# Generated from templates/extras/wezterm/NAME.toml. Do not edit.
+
+[colors]
+foreground = "#231F33"
+background = "#FAFAFA"
+cursor_fg = "#FAFAFA"
+cursor_bg = "#7C4DDB"
+cursor_border = "#7C4DDB"
+selection_fg = "#231F33"
+selection_bg = "#E0D2FF"
+ansi = [
+  "#2B2B3A",
+  "#CC2E68",
+  "#1C7C45",
+  "#A35A00",
+  "#3F66DE",
+  "#7C4DDB",
+  "#007A8A",
+  "#6B6B7B",
+]
+brights = [
+  "#565670",
+  "#E0457F",
+  "#2B9156",
+  "#9A7800",
+  "#5580F0",
+  "#9466F0",
+  "#008EA0",
+  "#80808F",
+]
+
+[metadata]
+name = "Lux"

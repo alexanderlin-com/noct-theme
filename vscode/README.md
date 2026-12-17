@@ -1,9 +1,18 @@
-# Noct Theme
+# Noct and Lux
 
-A cyber pastel dark theme for VS Code, with a near-black background, electric cyan
-accents and a pastel terminal palette.
+Cyber pastel themes for VS Code. Noct is dark, with a near-black background and
+periwinkle accents. Lux is its light counterpart.
 
-Install the `.vsix`, then run **Preferences: Color Theme** and choose **Noct**.
+Install the `.vsix`, then run **Preferences: Color Theme** and choose **Noct**
+or **Lux**.
+
+To follow the system's light or dark mode, add this to your settings:
+
+```json
+"window.autoDetectColorScheme": true,
+"workbench.preferredDarkColorTheme": "Noct",
+"workbench.preferredLightColorTheme": "Lux"
+```
 
 Themes for Neovim and several terminals are in the
 [main repository](https://github.com/alexanderlin-com/noct-theme).

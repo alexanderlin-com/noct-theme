@@ -1,4 +1,10 @@
 {
+  "theme": {
+    "label": "Noct",
+    "type": "dark",
+    "nvim_background": "NONE",
+    "git_alpha": "90"
+  },
   "colors": {
     "void": "#0A0A0A",
     "surface": "#141414",
@@ -9,8 +15,9 @@
     "muted": "#676767",
     "dim": "#D9D9D9",
     "text": "#F0EBFF",
-    "black": "#000000",
-    "white": "#FFFFFF",
+    "bright": "#FFFFFF",
+    "on_accent": "#000000",
+    "veil": "#000000",
 
     "cyan": "#38D0FF",
     "lavender": "#CDB4FF",
@@ -45,6 +52,6 @@
     "bright_blue": "#BDD7FF",
     "bright_purple": "#E0CCFF",
     "bright_cyan": "#B8F5FF",
-    "bright_white": "white"
+    "bright_white": "bright"
   }
 }

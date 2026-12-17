@@ -1,18 +1,18 @@
 -- =========================================================
 --  Noct — a cyber pastel colorscheme for Neovim
---  Transparent background variant
---  Generated from templates/colors/noct.lua. Do not edit.
+--  Generated from templates/colors/NAME.lua. Do not edit.
 -- =========================================================
 
 vim.cmd("highlight clear")
 if vim.fn.exists("syntax_on") then vim.cmd("syntax reset") end
+vim.o.background = "dark"
 vim.g.colors_name = "noct"
 vim.o.termguicolors = true
 
 local c = {
   -- base
   none        = "NONE",
-  bg          = "NONE",          -- transparent
+  bg          = "NONE",
   bg_solid    = "#0A0A0A",       -- used for floats/popups
   bg_subtle   = "#141414",
   bg_highlight= "#3D3D6B",
@@ -22,7 +22,7 @@ local c = {
   fg_ghost    = "#4A4A6A",
 
   -- accents
-  cyan        = "#5CE1FF",
+  cyan        = "#38D0FF",
   lavender    = "#CDB4FF",
   periwinkle  = "#A0C4FF",
   aqua        = "#97EEFF",
@@ -35,12 +35,12 @@ local c = {
   -- diagnostics
   error       = "#FF8FAB",
   warn        = "#FFD6A5",
-  info        = "#A0C4FF",
-  hint        = "#38D0FF",
+  info        = "#38D0FF",
+  hint        = "#A0C4FF",
 
   -- git
   added       = "#B8F0B0",
-  modified    = "#A0C4FF",
+  modified    = "#38D0FF",
   deleted     = "#FF8FAB",
 }
 
@@ -54,8 +54,8 @@ end
 hi("Normal",          { fg = c.fg,       bg = c.bg })
 hi("NormalNC",        { fg = c.fg_dim,   bg = c.bg })
 hi("NormalFloat",     { fg = c.fg,       bg = c.bg_solid })
-hi("FloatBorder",     { fg = c.cyan,     bg = c.bg_solid })
-hi("FloatTitle",      { fg = c.cyan,     bg = c.bg_solid, bold = true })
+hi("FloatBorder",     { fg = c.periwinkle,     bg = c.bg_solid })
+hi("FloatTitle",      { fg = c.periwinkle,     bg = c.bg_solid, bold = true })
 
 -- =========================================================
 --  Syntax
@@ -69,7 +69,7 @@ hi("Float",           { fg = c.orange })
 hi("Boolean",         { fg = c.pink })
 
 hi("Identifier",      { fg = c.fg })
-hi("Function",        { fg = c.periwinkle })
+hi("Function",        { fg = c.cyan })
 
 hi("Statement",       { fg = c.aqua })
 hi("Keyword",         { fg = c.aqua,     italic = true })
@@ -89,15 +89,15 @@ hi("StorageClass",    { fg = c.lavender })
 hi("Structure",       { fg = c.gold })
 hi("Typedef",         { fg = c.gold })
 
-hi("Special",         { fg = c.cyan })
-hi("SpecialChar",     { fg = c.cyan })
+hi("Special",         { fg = c.periwinkle })
+hi("SpecialChar",     { fg = c.periwinkle })
 hi("Delimiter",       { fg = c.aqua })
 hi("SpecialComment",  { fg = c.fg_ghost, italic = true })
 
 hi("Underlined",      { underline = true })
 hi("Ignore",          { fg = c.fg_ghost })
 hi("Error",           { fg = c.error })
-hi("Todo",            { fg = c.bg_solid, bg = c.cyan, bold = true })
+hi("Todo",            { fg = c.bg_solid, bg = c.periwinkle, bold = true })
 
 -- =========================================================
 --  UI
@@ -119,7 +119,7 @@ hi("MatchParen",      { fg = c.lavender,  bold = true, underline = true })
 hi("Visual",          { bg = "#2D2640" })
 hi("VisualNOS",       { bg = "#1E1A2E" })
 
-hi("Search",          { fg = c.bg_solid,  bg = c.cyan })
+hi("Search",          { fg = c.bg_solid,  bg = c.periwinkle })
 hi("IncSearch",       { fg = c.bg_solid,  bg = c.lavender })
 hi("CurSearch",       { fg = c.bg_solid,  bg = c.lavender })
 hi("Substitute",      { fg = c.bg_solid,  bg = c.pink })
@@ -134,22 +134,22 @@ hi("TabLineSel",      { fg = c.fg,        bg = c.bg,      bold = true })
 hi("TabLineFill",     { bg = c.bg_solid })
 
 hi("Pmenu",           { fg = c.fg,        bg = c.bg_solid })
-hi("PmenuSel",        { fg = c.cyan,      bg = "#1A1A1A", bold = true })
+hi("PmenuSel",        { fg = c.periwinkle,      bg = "#1A1A1A", bold = true })
 hi("PmenuSbar",       { bg = c.bg_subtle })
-hi("PmenuThumb",      { bg = c.cyan })
+hi("PmenuThumb",      { bg = c.periwinkle })
 
-hi("WildMenu",        { fg = c.bg_solid,  bg = c.cyan })
+hi("WildMenu",        { fg = c.bg_solid,  bg = c.periwinkle })
 
-hi("Directory",       { fg = c.periwinkle })
-hi("Title",           { fg = c.cyan,      bold = true })
+hi("Directory",       { fg = c.cyan })
+hi("Title",           { fg = c.periwinkle,      bold = true })
 
 hi("NonText",         { fg = "#2A2A3A" })
 hi("SpecialKey",      { fg = "#2A2A3A" })
 hi("Whitespace",      { fg = "#2A2A3A" })
 hi("EndOfBuffer",     { fg = "#2A2A3A" })
 
-hi("Question",        { fg = c.cyan })
-hi("MoreMsg",         { fg = c.cyan })
+hi("Question",        { fg = c.periwinkle })
+hi("MoreMsg",         { fg = c.periwinkle })
 hi("ModeMsg",         { fg = c.fg,        bold = true })
 hi("MsgArea",         { fg = c.fg_dim })
 hi("WarningMsg",      { fg = c.warn })
@@ -202,16 +202,16 @@ hi("@keyword.return",           { fg = c.aqua,       italic = true })
 hi("@keyword.import",           { fg = c.lavender })
 hi("@keyword.modifier",         { fg = c.lavender })
 
-hi("@function",                 { fg = c.periwinkle })
-hi("@function.builtin",         { fg = c.periwinkle, italic = true })
-hi("@function.call",            { fg = c.periwinkle })
+hi("@function",                 { fg = c.cyan })
+hi("@function.builtin",         { fg = c.cyan, italic = true })
+hi("@function.call",            { fg = c.cyan })
 hi("@function.method",          { fg = c.pink })
 hi("@function.method.call",     { fg = c.pink })
 hi("@constructor",              { fg = c.gold })
 
 hi("@string",                   { fg = c.mint })
 hi("@string.escape",            { fg = c.fg })
-hi("@string.special",           { fg = c.cyan })
+hi("@string.special",           { fg = c.periwinkle })
 hi("@string.regexp",            { fg = c.orange })
 
 hi("@number",                   { fg = c.orange })
@@ -235,7 +235,7 @@ hi("@operator",                 { fg = c.aqua })
 hi("@punctuation",              { fg = c.aqua })
 hi("@punctuation.delimiter",    { fg = c.aqua })
 hi("@punctuation.bracket",      { fg = c.aqua })
-hi("@punctuation.special",      { fg = c.cyan })
+hi("@punctuation.special",      { fg = c.periwinkle })
 
 hi("@namespace",                { fg = c.fg })
 hi("@module",                   { fg = c.fg,         italic = true })
@@ -248,10 +248,10 @@ hi("@attribute",                { fg = c.lavender })
 hi("@property",                 { fg = c.pink })
 
 hi("@markup.heading",           { fg = c.lavender,   bold = true })
-hi("@markup.link",              { fg = c.cyan,       underline = true })
+hi("@markup.link",              { fg = c.periwinkle,       underline = true })
 hi("@markup.link.label",        { fg = c.pink })
 hi("@markup.raw",               { fg = c.mint })
 hi("@markup.italic",            { fg = c.pink,       italic = true })
 hi("@markup.bold",              { fg = c.pink,       bold = true })
-hi("@markup.list",              { fg = c.cyan })
+hi("@markup.list",              { fg = c.periwinkle })
 hi("@markup.quote",             { fg = c.aqua,       italic = true })

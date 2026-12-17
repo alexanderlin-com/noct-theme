@@ -16,4 +16,4 @@ License, Version 2.0.
   https://github.com/t3dotgg/vsc-material-but-i-wont-sue-you
 
 Changes from the original: the syntax rules were rewritten, and the syntax,
-interface and terminal colors were replaced with the Noct palette.
+interface and terminal colors were replaced with the Noct and Lux palettes.

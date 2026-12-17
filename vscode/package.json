@@ -1,8 +1,8 @@
 {
   "name": "noct-theme",
-  "displayName": "Noct Theme",
-  "description": "A cyber pastel dark theme. Pure void background, electric cyan accents, dreamy terminal palette.",
-  "version": "0.2.0",
+  "displayName": "Noct and Lux",
+  "description": "Cyber pastel themes. Noct is dark with a near-black background; Lux is its light counterpart.",
+  "version": "0.3.0",
   "publisher": "alexanderlin",
   "engines": {
     "vscode": "^1.60.0"
@@ -12,6 +12,7 @@
   ],
   "keywords": [
     "dark",
+    "light",
     "cyber",
     "pastel",
     "minimal",
@@ -23,6 +24,11 @@
         "label": "Noct",
         "uiTheme": "vs-dark",
         "path": "./themes/noct-color-theme.json"
+      },
+      {
+        "label": "Lux",
+        "uiTheme": "vs",
+        "path": "./themes/lux-color-theme.json"
       }
     ]
   },

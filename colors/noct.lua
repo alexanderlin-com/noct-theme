@@ -1,6 +1,7 @@
 -- =========================================================
 --  Noct — a cyber pastel colorscheme for Neovim
 --  Transparent background variant
+--  Generated from templates/colors/noct.lua. Do not edit.
 -- =========================================================
 
 vim.cmd("highlight clear")
@@ -15,29 +16,27 @@ local c = {
   bg_solid    = "#0A0A0A",       -- used for floats/popups
   bg_subtle   = "#141414",
   bg_highlight= "#3D3D6B",
-  fg          = "#EEFFFF",
+  fg          = "#F0EBFF",
   fg_dim      = "#D9D9D9",
   fg_muted    = "#676767",
   fg_ghost    = "#4A4A6A",
 
   -- accents
-  teal        = "#80CBC4",
+  teal        = "#7DF5D8",
   lavender    = "#CDB4FF",
   periwinkle  = "#A0C4FF",
   aqua        = "#97EEFF",
   mint        = "#B8F0B0",
   peach       = "#FFD6A5",
   pink        = "#FF8FAB",
-  gold        = "#FFCB6B",
-  orange      = "#F78C6C",
-  red         = "#ff9cac",
-  purple      = "#C792EA",
+  gold        = "#FFF0A0",
+  orange      = "#FFAD8A",
 
   -- diagnostics
   error       = "#FF8FAB",
   warn        = "#FFD6A5",
   info        = "#A0C4FF",
-  hint        = "#80CBC4",
+  hint        = "#7DF5D8",
 
   -- git
   added       = "#B8F0B0",

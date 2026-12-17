@@ -1,0 +1,33 @@
+# Generated from templates/extras/wezterm/noct.toml. Do not edit.
+
+[colors]
+foreground = "{{text}}"
+background = "{{void}}"
+cursor_fg = "{{void}}"
+cursor_bg = "{{lavender}}"
+cursor_border = "{{lavender}}"
+selection_fg = "{{text}}"
+selection_bg = "{{selection}}"
+ansi = [
+  "{{terminal.black}}",
+  "{{terminal.red}}",
+  "{{terminal.green}}",
+  "{{terminal.yellow}}",
+  "{{terminal.blue}}",
+  "{{terminal.purple}}",
+  "{{terminal.cyan}}",
+  "{{terminal.white}}",
+]
+brights = [
+  "{{terminal.bright_black}}",
+  "{{terminal.bright_red}}",
+  "{{terminal.bright_green}}",
+  "{{terminal.bright_yellow}}",
+  "{{terminal.bright_blue}}",
+  "{{terminal.bright_purple}}",
+  "{{terminal.bright_cyan}}",
+  "{{terminal.bright_white}}",
+]
+
+[metadata]
+name = "Noct"

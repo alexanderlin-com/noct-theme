@@ -1,0 +1,19 @@
+Noct Theme
+Copyright 2026 Alexander Lin
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The VS Code theme is derived from Material Theme, by way of the fork
+"Material Theme (But I won't sue you)". Both are licensed under the Apache
+License, Version 2.0.
+
+  Material Theme
+  Copyright 2017 Mattia Astorino
+  https://github.com/Dramaga11/vsc-material-theme
+
+  Material Theme (But I won't sue you)
+  Copyright 2025 Theo Browne
+  https://github.com/t3dotgg/vsc-material-but-i-wont-sue-you
+
+Changes from the original: the syntax rules were rewritten, and the syntax,
+interface and terminal colors were replaced with the Noct palette.

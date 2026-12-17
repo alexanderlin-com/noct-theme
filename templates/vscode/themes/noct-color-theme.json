@@ -1,0 +1,745 @@
+// Derived from Material Theme and modified for Noct. See NOTICE.
+// Generated from templates/vscode/themes/noct-color-theme.json. Do not edit.
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Noct",
+  "type": "dark",
+  "semanticHighlighting": true,
+  "semanticTokenColors": {
+    "parameter": {
+      "foreground": "{{text}}",
+      "italic": true
+    },
+    "property": "{{pink}}",
+    "method": "{{pink}}",
+    "function": "{{periwinkle}}",
+    "function.defaultLibrary": {
+      "foreground": "{{periwinkle}}",
+      "italic": true
+    },
+    "class": "{{gold}}",
+    "interface": "{{gold}}",
+    "enum": "{{gold}}",
+    "type": "{{gold}}",
+    "struct": "{{gold}}",
+    "typeParameter": "{{gold}}",
+    "enumMember": "{{peach}}",
+    "namespace": {
+      "foreground": "{{text}}",
+      "italic": true
+    },
+    "decorator": "{{lavender}}",
+    "macro": "{{lavender}}"
+  },
+  "tokenColors": [
+    {
+      "name": "Plain text and variables",
+      "scope": [
+        "variable",
+        "variable.other",
+        "meta.embedded",
+        "meta.template.expression"
+      ],
+      "settings": {
+        "foreground": "{{text}}"
+      }
+    },
+    {
+      "name": "Comments",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment",
+        "string.quoted.docstring",
+        "string.quoted.docstring punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "{{ghost}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Punctuation and operators",
+      "scope": [
+        "punctuation",
+        "keyword.operator",
+        "meta.brace"
+      ],
+      "settings": {
+        "foreground": "{{aqua}}"
+      }
+    },
+    {
+      "name": "Template interpolation",
+      "scope": [
+        "punctuation.definition.template-expression",
+        "punctuation.section.embedded"
+      ],
+      "settings": {
+        "foreground": "{{teal}}"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": [
+        "string",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "{{mint}}"
+      }
+    },
+    {
+      "name": "String escapes",
+      "scope": [
+        "constant.character.escape"
+      ],
+      "settings": {
+        "foreground": "{{text}}"
+      }
+    },
+    {
+      "name": "Regular expressions",
+      "scope": [
+        "string.regexp"
+      ],
+      "settings": {
+        "foreground": "{{orange}}"
+      }
+    },
+    {
+      "name": "Numbers",
+      "scope": [
+        "constant.numeric",
+        "keyword.other.unit"
+      ],
+      "settings": {
+        "foreground": "{{orange}}"
+      }
+    },
+    {
+      "name": "Booleans",
+      "scope": [
+        "constant.language.boolean",
+        "constant.language.json"
+      ],
+      "settings": {
+        "foreground": "{{pink}}",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Constants",
+      "scope": [
+        "constant.other",
+        "variable.other.constant",
+        "variable.other.enummember",
+        "support.constant"
+      ],
+      "settings": {
+        "foreground": "{{peach}}"
+      }
+    },
+    {
+      "name": "Built-in constants",
+      "scope": [
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "{{peach}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Keywords",
+      "scope": [
+        "keyword",
+        "keyword.control",
+        "storage.type.function",
+        "keyword.operator.new",
+        "keyword.operator.expression",
+        "keyword.operator.logical.python"
+      ],
+      "settings": {
+        "foreground": "{{aqua}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Imports and preprocessor",
+      "scope": [
+        "keyword.control.import",
+        "keyword.control.from",
+        "keyword.control.export",
+        "keyword.control.directive",
+        "meta.preprocessor"
+      ],
+      "settings": {
+        "foreground": "{{lavender}}",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Declarations and modifiers",
+      "scope": [
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "{{lavender}}"
+      }
+    },
+    {
+      "name": "Arrow functions",
+      "scope": [
+        "storage.type.function.arrow"
+      ],
+      "settings": {
+        "foreground": "{{aqua}}",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Types and classes",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.other.inherited-class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "{{gold}}"
+      }
+    },
+    {
+      "name": "Built-in types",
+      "scope": [
+        "support.type.primitive",
+        "support.type.builtin",
+        "storage.type.primitive",
+        "storage.type.built-in"
+      ],
+      "settings": {
+        "foreground": "{{gold}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "{{periwinkle}}"
+      }
+    },
+    {
+      "name": "Built-in functions",
+      "scope": [
+        "support.function.builtin"
+      ],
+      "settings": {
+        "foreground": "{{periwinkle}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Methods",
+      "scope": [
+        "entity.name.function.member",
+        "meta.definition.method entity.name.function",
+        "meta.method-call entity.name.function"
+      ],
+      "settings": {
+        "foreground": "{{pink}}"
+      }
+    },
+    {
+      "name": "Properties",
+      "scope": [
+        "variable.other.property",
+        "variable.other.object.property",
+        "variable.other.member",
+        "meta.object-literal.key",
+        "support.variable.property",
+        "meta.attribute.python"
+      ],
+      "settings": {
+        "foreground": "{{pink}}"
+      }
+    },
+    {
+      "name": "Parameters",
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "{{text}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Language variables",
+      "scope": [
+        "variable.language"
+      ],
+      "settings": {
+        "foreground": "{{pink}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Modules",
+      "scope": [
+        "entity.name.namespace",
+        "entity.name.module",
+        "support.module"
+      ],
+      "settings": {
+        "foreground": "{{text}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Decorators and attributes",
+      "scope": [
+        "meta.decorator",
+        "entity.name.function.decorator",
+        "punctuation.definition.decorator",
+        "meta.attribute.rust"
+      ],
+      "settings": {
+        "foreground": "{{lavender}}"
+      }
+    },
+    {
+      "name": "Tags",
+      "scope": [
+        "entity.name.tag"
+      ],
+      "settings": {
+        "foreground": "{{pink}}"
+      }
+    },
+    {
+      "name": "Tag punctuation",
+      "scope": [
+        "punctuation.definition.tag"
+      ],
+      "settings": {
+        "foreground": "{{aqua}}"
+      }
+    },
+    {
+      "name": "Tag attributes",
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "{{lavender}}"
+      }
+    },
+    {
+      "name": "CSS selectors",
+      "scope": [
+        "entity.other.attribute-name.class.css",
+        "entity.other.attribute-name.id.css"
+      ],
+      "settings": {
+        "foreground": "{{gold}}"
+      }
+    },
+    {
+      "name": "Data keys",
+      "scope": [
+        "support.type.property-name",
+        "entity.name.tag.yaml",
+        "support.type.property-name.toml",
+        "keyword.other.definition.ini"
+      ],
+      "settings": {
+        "foreground": "{{pink}}",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Data sections",
+      "scope": [
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "{{lavender}}"
+      }
+    },
+    {
+      "name": "Headings",
+      "scope": [
+        "markup.heading",
+        "entity.name.section.markdown"
+      ],
+      "settings": {
+        "foreground": "{{lavender}}",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Links",
+      "scope": [
+        "markup.underline.link"
+      ],
+      "settings": {
+        "foreground": "{{teal}}",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Link text",
+      "scope": [
+        "string.other.link.title",
+        "string.other.link.description"
+      ],
+      "settings": {
+        "foreground": "{{pink}}"
+      }
+    },
+    {
+      "name": "Code in prose",
+      "scope": [
+        "markup.inline.raw",
+        "markup.fenced_code.block"
+      ],
+      "settings": {
+        "foreground": "{{mint}}"
+      }
+    },
+    {
+      "name": "Italic",
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "foreground": "{{pink}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Bold",
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "foreground": "{{pink}}",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Bold italic",
+      "scope": [
+        "markup.bold markup.italic",
+        "markup.italic markup.bold"
+      ],
+      "settings": {
+        "foreground": "{{pink}}",
+        "fontStyle": "bold italic"
+      }
+    },
+    {
+      "name": "List markers",
+      "scope": [
+        "punctuation.definition.list"
+      ],
+      "settings": {
+        "foreground": "{{teal}}"
+      }
+    },
+    {
+      "name": "Quotes",
+      "scope": [
+        "markup.quote"
+      ],
+      "settings": {
+        "foreground": "{{aqua}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Added lines",
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "{{mint}}"
+      }
+    },
+    {
+      "name": "Changed lines",
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "{{periwinkle}}"
+      }
+    },
+    {
+      "name": "Deleted lines",
+      "scope": [
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "{{pink}}"
+      }
+    },
+    {
+      "name": "Errors",
+      "scope": [
+        "invalid"
+      ],
+      "settings": {
+        "foreground": "{{pink}}"
+      }
+    }
+  ],
+  "colors": {
+    "focusBorder": "{{teal}}40",
+    "foreground": "{{text}}",
+    "button.background": "{{teal}}",
+    "button.foreground": "{{black}}",
+    "button.hoverBackground": "{{teal}}CC",
+    "dropdown.background": "{{void}}",
+    "dropdown.border": "{{teal}}18",
+    "input.background": "{{surface}}",
+    "input.foreground": "{{text}}",
+    "input.placeholderForeground": "{{text}}60",
+    "input.border": "{{teal}}18",
+    "inputOption.activeBorder": "{{teal}}40",
+    "inputOption.activeBackground": "{{teal}}20",
+    "inputValidation.errorBorder": "{{pink}}",
+    "inputValidation.infoBorder": "{{periwinkle}}",
+    "inputValidation.warningBorder": "{{peach}}",
+    "list.activeSelectionBackground": "{{void}}",
+    "list.activeSelectionForeground": "{{teal}}",
+    "list.activeSelectionIconForeground": "{{teal}}",
+    "list.inactiveSelectionBackground": "{{black}}30",
+    "list.inactiveSelectionForeground": "{{teal}}",
+    "list.inactiveSelectionIconForeground": "{{teal}}",
+    "list.hoverBackground": "{{void}}",
+    "list.hoverForeground": "{{white}}",
+    "list.focusBackground": "{{text}}20",
+    "list.focusForeground": "{{text}}",
+    "list.highlightForeground": "{{teal}}",
+    "list.dropBackground": "{{pink}}80",
+    "activityBar.background": "{{void}}",
+    "activityBar.foreground": "{{text}}",
+    "activityBar.border": "{{teal}}18",
+    "activityBar.activeBorder": "{{teal}}",
+    "activityBar.dropBackground": "{{pink}}80",
+    "activityBarBadge.background": "{{teal}}",
+    "activityBarBadge.foreground": "{{black}}",
+    "activityBarTop.activeBorder": "{{teal}}",
+    "sideBar.background": "{{void}}",
+    "sideBar.foreground": "{{muted}}",
+    "sideBar.border": "{{teal}}18",
+    "sideBarTitle.foreground": "{{text}}",
+    "sideBarSectionHeader.background": "{{void}}",
+    "sideBarSectionHeader.border": "{{teal}}18",
+    "editorGroup.border": "{{teal}}18",
+    "editorGroup.dropBackground": "{{pink}}80",
+    "editorGroup.focusedEmptyBorder": "{{pink}}",
+    "editorGroupHeader.tabsBackground": "{{void}}",
+    "tab.border": "{{teal}}10",
+    "tab.activeBorder": "{{teal}}",
+    "tab.activeBorderTop": "{{black}}00",
+    "tab.activeBackground": "{{void}}",
+    "tab.activeForeground": "{{white}}",
+    "tab.inactiveBackground": "{{void}}",
+    "tab.inactiveForeground": "{{muted}}",
+    "tab.unfocusedActiveBorder": "{{muted}}",
+    "tab.unfocusedActiveBorderTop": "{{black}}00",
+    "tab.unfocusedActiveForeground": "{{text}}",
+    "tab.activeModifiedBorder": "{{black}}00",
+    "tab.unfocusedActiveModifiedBorder": "{{black}}00",
+    "tab.inactiveModifiedBorder": "{{pink}}90",
+    "tab.unfocusedInactiveModifiedBorder": "{{pink}}90",
+    "editor.background": "{{void}}",
+    "editor.foreground": "{{text}}",
+    "editorLineNumber.foreground": "{{line}}",
+    "editorLineNumber.activeForeground": "{{ghost}}",
+    "editorCursor.foreground": "{{lavender}}",
+    "editorCursor.background": "{{void}}",
+    "editor.selectionBackground": "{{lavender}}25",
+    "editor.selectionHighlightBackground": "{{lavender}}15",
+    "editor.wordHighlightBackground": "{{teal}}30",
+    "editor.wordHighlightStrongBackground": "{{mint}}30",
+    "editor.lineHighlightBackground": "{{white}}08",
+    "editor.lineHighlightBorder": "{{black}}00",
+    "editor.findMatchBackground": "{{black}}",
+    "editor.findMatchHighlightBackground": "{{black}}50",
+    "editor.findRangeHighlightBackground": "{{peach}}20",
+    "editor.findMatchBorder": "{{teal}}",
+    "editor.findMatchHighlightBorder": "{{white}}30",
+    "editor.rangeHighlightBackground": "{{white}}0D",
+    "editorWhitespace.foreground": "{{text}}20",
+    "editorIndentGuide.background1": "{{line}}",
+    "editorIndentGuide.activeBackground1": "{{ghost}}",
+    "editorRuler.foreground": "{{line}}",
+    "editorBracketMatch.border": "{{lavender}}50",
+    "editorBracketMatch.background": "{{lavender}}10",
+    "editorWidget.background": "{{void}}",
+    "editorWidget.border": "{{teal}}",
+    "editorWidget.resizeBorder": "{{teal}}",
+    "editorHoverWidget.background": "{{void}}",
+    "editorHoverWidget.border": "{{teal}}18",
+    "editorSuggestWidget.background": "{{void}}",
+    "editorSuggestWidget.border": "{{teal}}18",
+    "editorSuggestWidget.foreground": "{{text}}",
+    "editorSuggestWidget.highlightForeground": "{{teal}}",
+    "editorSuggestWidget.selectedBackground": "{{black}}50",
+    "editorMarkerNavigation.background": "{{text}}05",
+    "editorInfo.foreground": "{{periwinkle}}70",
+    "editorWarning.foreground": "{{peach}}70",
+    "editorError.foreground": "{{pink}}70",
+    "editorGutter.modifiedBackground": "{{periwinkle}}60",
+    "editorGutter.addedBackground": "{{mint}}60",
+    "editorGutter.deletedBackground": "{{pink}}60",
+    "editorOverviewRuler.border": "{{void}}",
+    "editorOverviewRuler.findMatchForeground": "{{teal}}",
+    "editorOverviewRuler.errorForeground": "{{pink}}40",
+    "editorOverviewRuler.warningForeground": "{{peach}}40",
+    "editorOverviewRuler.infoForeground": "{{periwinkle}}40",
+    "editorLink.activeForeground": "{{text}}",
+    "peekView.border": "{{black}}30",
+    "peekViewEditor.background": "{{surface}}",
+    "peekViewEditorGutter.background": "{{surface}}",
+    "peekViewEditor.matchHighlightBackground": "{{muted}}50",
+    "peekViewResult.background": "{{surface}}",
+    "peekViewResult.matchHighlightBackground": "{{muted}}50",
+    "peekViewResult.selectionBackground": "{{muted}}70",
+    "peekViewTitle.background": "{{surface}}",
+    "peekViewTitleDescription.foreground": "{{text}}60",
+    "diffEditor.insertedTextBackground": "{{mint}}20",
+    "diffEditor.removedTextBackground": "{{pink}}20",
+    "panel.background": "{{void}}",
+    "panel.border": "{{teal}}18",
+    "panel.dropBackground": "{{text}}",
+    "panelTitle.activeBorder": "{{teal}}",
+    "panelTitle.activeForeground": "{{white}}",
+    "panelTitle.inactiveForeground": "{{text}}",
+    "statusBar.background": "{{void}}",
+    "statusBar.foreground": "{{muted}}",
+    "statusBar.border": "{{teal}}18",
+    "statusBar.noFolderBackground": "{{void}}",
+    "statusBar.debuggingBackground": "{{teal}}33",
+    "statusBar.debuggingForeground": "{{teal}}",
+    "statusBarItem.activeBackground": "{{pink}}80",
+    "statusBarItem.hoverBackground": "{{muted}}20",
+    "statusBarItem.remoteBackground": "{{teal}}14",
+    "statusBarItem.remoteForeground": "{{teal}}",
+    "statusBarItem.remoteHoverBackground": "{{teal}}",
+    "statusBarItem.remoteHoverForeground": "{{black}}",
+    "titleBar.activeBackground": "{{void}}",
+    "titleBar.activeForeground": "{{text}}",
+    "titleBar.inactiveBackground": "{{void}}",
+    "titleBar.inactiveForeground": "{{muted}}",
+    "titleBar.border": "{{teal}}18",
+    "menubar.selectionBackground": "{{black}}30",
+    "menubar.selectionForeground": "{{teal}}",
+    "menubar.selectionBorder": "{{black}}30",
+    "menu.background": "{{void}}",
+    "menu.foreground": "{{text}}",
+    "menu.selectionBackground": "{{black}}50",
+    "menu.selectionForeground": "{{teal}}",
+    "menu.selectionBorder": "{{black}}30",
+    "menu.separatorBackground": "{{text}}",
+    "quickInput.background": "{{void}}",
+    "quickInput.foreground": "{{muted}}",
+    "quickInput.list.focusBackground": "{{text}}20",
+    "notifications.background": "{{void}}",
+    "notifications.foreground": "{{text}}",
+    "notificationLink.foreground": "{{teal}}",
+    "breadcrumb.background": "{{void}}",
+    "breadcrumb.foreground": "{{muted}}",
+    "breadcrumb.focusForeground": "{{text}}",
+    "breadcrumb.activeSelectionForeground": "{{teal}}",
+    "breadcrumbPicker.background": "{{void}}",
+    "settings.dropdownBackground": "{{void}}",
+    "settings.dropdownForeground": "{{text}}",
+    "settings.numberInputBackground": "{{void}}",
+    "settings.numberInputForeground": "{{text}}",
+    "settings.textInputBackground": "{{void}}",
+    "settings.textInputForeground": "{{text}}",
+    "settings.checkboxBackground": "{{void}}",
+    "settings.checkboxForeground": "{{text}}",
+    "settings.headerForeground": "{{teal}}",
+    "settings.modifiedItemIndicator": "{{teal}}",
+    "badge.background": "{{black}}30",
+    "badge.foreground": "{{teal}}",
+    "progressBar.background": "{{teal}}",
+    "scrollbar.shadow": "{{black}}30",
+    "scrollbarSlider.background": "{{text}}15",
+    "scrollbarSlider.hoverBackground": "{{text}}10",
+    "scrollbarSlider.activeBackground": "{{teal}}80",
+    "sash.hoverBorder": "{{teal}}80",
+    "tree.indentGuidesStroke": "{{line}}",
+    "widget.shadow": "{{black}}30",
+    "selection.background": "{{teal}}40",
+    "pickerGroup.border": "{{white}}1A",
+    "pickerGroup.foreground": "{{teal}}",
+    "textLink.foreground": "{{teal}}",
+    "textLink.activeForeground": "{{text}}",
+    "toolbar.activeBackground": "{{teal}}26",
+    "notebook.focusedCellBorder": "{{teal}}",
+    "notebook.inactiveFocusedCellBorder": "{{teal}}50",
+    "commandCenter.activeBorder": "{{teal}}80",
+    "chat.slashCommandForeground": "{{teal}}",
+    "chat.avatarForeground": "{{teal}}",
+    "extensionButton.background": "{{teal}}14",
+    "extensionButton.foreground": "{{teal}}",
+    "extensionButton.hoverBackground": "{{teal}}33",
+    "extensionButton.separator": "{{teal}}33",
+    "extensionButton.prominentBackground": "{{teal}}14",
+    "extensionButton.prominentForeground": "{{teal}}",
+    "extensionButton.prominentHoverBackground": "{{teal}}33",
+    "extensionBadge.remoteForeground": "{{text}}",
+    "gitDecoration.deletedResourceForeground": "{{pink}}90",
+    "gitDecoration.conflictingResourceForeground": "{{peach}}90",
+    "gitDecoration.modifiedResourceForeground": "{{periwinkle}}90",
+    "gitDecoration.untrackedResourceForeground": "{{mint}}90",
+    "gitDecoration.ignoredResourceForeground": "{{muted}}90",
+    "debugToolBar.background": "{{void}}",
+    "debugConsole.errorForeground": "{{pink}}",
+    "debugConsole.infoForeground": "{{aqua}}",
+    "debugConsole.warningForeground": "{{peach}}",
+    "listFilterWidget.background": "{{black}}30",
+    "listFilterWidget.outline": "{{black}}30",
+    "listFilterWidget.noMatchesOutline": "{{black}}30",
+    "editorBracketHighlight.foreground1": "{{teal}}",
+    "editorBracketHighlight.foreground2": "{{lavender}}",
+    "editorBracketHighlight.foreground3": "{{periwinkle}}",
+    "editorBracketHighlight.foreground4": "{{aqua}}",
+    "editorBracketHighlight.foreground5": "{{peach}}",
+    "editorBracketHighlight.foreground6": "{{mint}}",
+    "editorBracketHighlight.unexpectedBracket.foreground": "{{pink}}",
+    "terminal.background": "{{void}}",
+    "terminal.foreground": "{{text}}",
+    "terminalCursor.foreground": "{{lavender}}",
+    "terminalCursor.background": "{{void}}",
+    "terminal.selectionBackground": "{{lavender}}25",
+    "terminal.ansiBlack": "{{terminal.black}}",
+    "terminal.ansiRed": "{{terminal.red}}",
+    "terminal.ansiGreen": "{{terminal.green}}",
+    "terminal.ansiYellow": "{{terminal.yellow}}",
+    "terminal.ansiBlue": "{{terminal.blue}}",
+    "terminal.ansiMagenta": "{{terminal.purple}}",
+    "terminal.ansiCyan": "{{terminal.cyan}}",
+    "terminal.ansiWhite": "{{terminal.white}}",
+    "terminal.ansiBrightBlack": "{{terminal.bright_black}}",
+    "terminal.ansiBrightRed": "{{terminal.bright_red}}",
+    "terminal.ansiBrightGreen": "{{terminal.bright_green}}",
+    "terminal.ansiBrightYellow": "{{terminal.bright_yellow}}",
+    "terminal.ansiBrightBlue": "{{terminal.bright_blue}}",
+    "terminal.ansiBrightMagenta": "{{terminal.bright_purple}}",
+    "terminal.ansiBrightCyan": "{{terminal.bright_cyan}}",
+    "terminal.ansiBrightWhite": "{{terminal.bright_white}}"
+  }
+}

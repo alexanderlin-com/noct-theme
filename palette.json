@@ -1,0 +1,50 @@
+{
+  "colors": {
+    "void": "#0A0A0A",
+    "surface": "#141414",
+    "raised": "#1A1A1A",
+    "line": "#2A2A3A",
+    "indigo": "#3D3D6B",
+    "ghost": "#4A4A6A",
+    "muted": "#676767",
+    "dim": "#D9D9D9",
+    "text": "#F0EBFF",
+    "black": "#000000",
+    "white": "#FFFFFF",
+
+    "teal": "#7DF5D8",
+    "lavender": "#CDB4FF",
+    "periwinkle": "#A0C4FF",
+    "aqua": "#97EEFF",
+    "mint": "#B8F0B0",
+    "peach": "#FFD6A5",
+    "pink": "#FF8FAB",
+    "gold": "#FFF0A0",
+    "orange": "#FFAD8A",
+
+    "selection": "#2D2640",
+    "selection_dim": "#1E1A2E",
+    "diff_add": "#0D1F0D",
+    "diff_change": "#0D1520",
+    "diff_delete": "#1F0D10",
+    "diff_text": "#1A2535"
+  },
+  "terminal": {
+    "black": "indigo",
+    "red": "pink",
+    "green": "mint",
+    "yellow": "peach",
+    "blue": "periwinkle",
+    "purple": "lavender",
+    "cyan": "aqua",
+    "white": "#E8F0FF",
+    "bright_black": "#7A7A9A",
+    "bright_red": "#FFB3C6",
+    "bright_green": "#CCFFCC",
+    "bright_yellow": "#FFE5B4",
+    "bright_blue": "#BDD7FF",
+    "bright_purple": "#E0CCFF",
+    "bright_cyan": "#B8F5FF",
+    "bright_white": "white"
+  }
+}

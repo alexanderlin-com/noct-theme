@@ -1,0 +1,23 @@
+{
+    "name": "Noct",
+    "background": "{{void}}",
+    "foreground": "{{text}}",
+    "cursorColor": "{{lavender}}",
+    "selectionBackground": "{{selection}}",
+    "black": "{{terminal.black}}",
+    "red": "{{terminal.red}}",
+    "green": "{{terminal.green}}",
+    "yellow": "{{terminal.yellow}}",
+    "blue": "{{terminal.blue}}",
+    "purple": "{{terminal.purple}}",
+    "cyan": "{{terminal.cyan}}",
+    "white": "{{terminal.white}}",
+    "brightBlack": "{{terminal.bright_black}}",
+    "brightRed": "{{terminal.bright_red}}",
+    "brightGreen": "{{terminal.bright_green}}",
+    "brightYellow": "{{terminal.bright_yellow}}",
+    "brightBlue": "{{terminal.bright_blue}}",
+    "brightPurple": "{{terminal.bright_purple}}",
+    "brightCyan": "{{terminal.bright_cyan}}",
+    "brightWhite": "{{terminal.bright_white}}"
+}

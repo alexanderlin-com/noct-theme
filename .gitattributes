@@ -1,0 +1,4 @@
+# Use LF line endings on every platform, so the shell script runs in Git Bash
+# and the build matches the files it generated.
+* text=auto eol=lf
+*.vsix binary
